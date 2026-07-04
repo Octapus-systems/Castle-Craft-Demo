@@ -62,8 +62,8 @@ export function Writing() {
               transition={{ duration: 0.6, delay: i * 0.08 }}
               className="bg-background p-8"
             >
-              <h3 className="text-lg font-medium text-foreground mb-3">{v.title}</h3>
-              <p className="text-sm text-foreground/70 leading-relaxed">{v.body}</p>
+              <h3 className="text-lg font-medium text-white mb-3">{v.title}</h3>
+              <p className="text-sm text-white/70 leading-relaxed">{v.body}</p>
             </motion.div>
           ))}
         </div>

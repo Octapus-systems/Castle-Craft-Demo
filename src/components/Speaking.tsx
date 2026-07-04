@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 
 const materials = [
-  { title: 'Specimen Flora', body: 'Olea europaea (centuries-old), Yucca rostrata, Chamaerops humilis, Chorisia speciosa, Agave, Washingtonia robusta, Dracaena Draco, Ficus, Bougainvillea, Queensland Bottle Tree.' },
+  { title: 'Specimen Flora', body: 'Olea europaea varieties (small to centuries-old), Yucca rostrata,Chamaerops humilis, Chorisia speciosa, Agave, Washingtonia robusta, Dracaena Draco, Ficus, Bougainvillea, Queensland Bottle Tree, luxury outdoor plants, ornamental trees and indoor plants' },
   { title: 'Hardscapes', body: 'Imported luxury pavings, exotic stone claddings, architectural tiles, custom geometric planter boxes, and elite heavy-duty pots.' },
   { title: 'Smart Irrigation', body: 'Custom micro-drip and automated smart irrigation tailored for villas, resorts, beachfront projects and infrastructure.' },
   { title: 'Architectural Lighting', body: 'High-end low-voltage LED uplighting for specimen silhouettes — installed by our in-house electrical division.' },
