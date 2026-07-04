@@ -27,8 +27,8 @@ export function About() {
           <motion.div {...fadeInUp} className="order-2 lg:order-1">
             <div className="photo-3d aspect-[4/3]">
               <img
-                src="https://images.pexels.com/photos/1732414/pexels-photo-1732414.jpeg?auto=compress&cs=tinysrgb&w=1200"
-                alt="Luxury villa landscape with mature palms"
+                src="/WhatsApp Image 2026-07-03 at 3.17.05 PM (1).jpeg"
+                alt="Aerial view of beachfront villa with pool and palm landscaping"
               />
             </div>
             <p className="mt-4 text-xs text-foreground/60 tracking-widest uppercase">
@@ -72,8 +72,8 @@ export function About() {
           <motion.div {...fadeInUp} transition={{ ...fadeInUp.transition, delay: 0.2 }}>
             <div className="photo-3d aspect-[4/3]">
               <img
-                src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1200"
-                alt="Architectural water feature and specimen trees"
+                src="/New image.png"
+                alt="Interior plantscaping with architectural specimen trees"
               />
             </div>
             <p className="mt-4 text-xs text-foreground/60 tracking-widest uppercase">

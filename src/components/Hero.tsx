@@ -7,8 +7,8 @@ export function Hero() {
       {/* Background */}
       <div className="absolute inset-0 w-full h-full">
         <img
-          src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=1920"
-          alt="Luxury villa landscape with palms and infinity pool"
+          src="/WhatsApp Image 2026-07-03 at 3.17.05 PM (2).jpeg"
+          alt="Dubai beachfront landscape with palms and succulents"
           width={1920}
           height={1280}
           fetchPriority="high"
