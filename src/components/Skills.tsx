@@ -14,7 +14,7 @@ const services = [
   {
     num: '03',
     title: 'Collector-Grade Treescaping & Plantscaping',
-    body: 'Unrivalled procurement, logistics, and installation of mature, high-grade architectural specimens, unique flora, and dense vertical gardens.'
+    body: 'We manage import, unrivalled procurement, logistics, and installation of mature,High-grade architectural specimens, unique flora, and dense vertical garden '
   },
   {
     num: '04',
@@ -43,8 +43,23 @@ const services = [
   },
   {
     num: '09',
+    title: 'MEP Services',
+    body: 'Seamless electromechanical, electrical, and plumbing integration for luxury villas, buildings and infrastructure developments.'
+  },
+  {
+    num: '10',
+    title: 'Indoor Plant Studio',
+    body: 'Custom indoor greenery solutions bridging the gap between nature and high-end interior design.'
+  },
+  {
+    num: '11',
+    title: 'Outdoor Facilities',
+    body: 'Custom-designed sports courts, interactive kids’ play zones, architectural pergolas, and premium BBQ kitchens.'
+  },
+  {
+    num: '12',
     title: 'Premium Landscape Maintenance',
-    body: 'The Castle Craft Advantage — long-term ecosystem care that safeguards specimen tree health and preserves investment value indefinitely.'
+    body: 'Long-term ecosystem care that safeguards specimen tree health and preserves investment value indefinitely.'
   }
 ]
 
